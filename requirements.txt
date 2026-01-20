@@ -1,0 +1,9 @@
+streamlit
+torch
+torchvision
+# 云端服务器没有显示器，所以要用 headless 版本的 opencv，否则会报错
+opencv-python-headless
+av
+streamlit-webrtc
+numpy
+pillow
